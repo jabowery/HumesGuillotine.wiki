@@ -6,10 +6,10 @@ There are many excuses to avoid accountability but here are the three that are m
 
 What follows are excuses so lazy that they barely merit mentioning let alone response:
 
-If this is such a great idea, why isn't it funded?
-If you're so smart why aren't you rich enough to fund this?
-There is no conspiracy among sociologists to suppress science.
-Correlation doesn't imply causation.
-Ecological correlations are invalid.
-Occam's Razor is specious.
+* If this is such a great idea, why isn't it funded?
+* If you're so smart why aren't you rich enough to fund this?
+* There is no conspiracy among sociologists to suppress science.
+* Correlation doesn't imply causation.
+* Ecological correlations are invalid.
+* Occam's Razor is specious.
 
