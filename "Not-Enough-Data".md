@@ -4,16 +4,16 @@ But just as important:
 
 The Return on Investment to risk ratio is exceedingly high compared to almost any conceivable investment in science.  Since you are numerically literate enough to raise the "Not Enough Data" question you are numerate enough to follow this ROI/risk math:
 
-BestPossible = The smallest executable archive possible for the dataset.
-BestCurrent = The smallest executable archive currently available.
-Difficulty = How hard is it to achieve the next increment of improvement.
-Return = The benefit we can expect from the next increment of improvement.
-Payout = The amount we pay for the next increment of improvement.
-Risk = The probability that a given increment of Difficulty will NOT yield benefit
+* BestPossible = The smallest executable archive possible for the dataset.
+* BestCurrent = The smallest executable archive currently available.
+* Difficulty = How hard is it to achieve the next increment of improvement.
+* Return = The benefit we can expect from the next increment of improvement.
+* Payout = The amount we pay for the next increment of improvement.
+* Risk = The probability that a given increment of Difficulty will NOT yield benefit
 
-Difficulty = kD/(BestCurrent-BestPossible)
-Return = kR * (1-Risk) * Difficulty
-Payout = kP
-ReturnOnInvestment = Return/Payout
+* Difficulty = kD/(BestCurrent-BestPossible)
+* Return = kR * (1-Risk) * Difficulty
+* Payout = kP
+* ReturnOnInvestment = Return/Payout
 
 You can play around the with constants of proportionality (kD, kR, kP) but the shape of the curve goes vertical.
