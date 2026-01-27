@@ -12,4 +12,4 @@ What follows are excuses so lazy that they barely merit mentioning let alone res
 * Correlation doesn't imply causation.
 * Ecological correlations are invalid.
 * Occam's Razor is specious.
-
+* Causation is specious because (quantum, etc.).
