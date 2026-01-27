@@ -13,3 +13,4 @@ What follows are excuses so lazy that they barely merit mentioning let alone res
 * Ecological correlations are invalid.
 * Occam's Razor is specious.
 * Causation is specious because (quantum, etc.).
+* You should respect the scientific experts.
